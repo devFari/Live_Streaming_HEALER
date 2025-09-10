@@ -1,0 +1,8 @@
+Instalação:
+
+    Copiar a pasta direto para a pasta C:
+
+    importar extenção node:
+        abrir o CMD como administrador
+        execultar o comando 'cd C:\CDLA_stremingRM'
+        execulta o comando'npm install express'

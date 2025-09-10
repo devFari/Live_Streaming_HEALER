@@ -1,0 +1,1 @@
+"C:\Program Files\VideoLAN\VLC\vlc.exe" --fullscreen rtmp://172.40.1.9/live/0

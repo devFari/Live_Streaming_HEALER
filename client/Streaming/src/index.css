@@ -1,0 +1,268 @@
+/* Estilos Gerais */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: 'Roboto', sans-serif;
+}
+
+h1{
+    color: #ee6523;
+}
+
+.container {
+    max-width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.button {
+    min-width: 150px;
+    text-align: center;
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #1a56db;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #1646b5;
+}
+
+.section {
+    padding: 40px 0;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Seção Principal (Hero) */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    gap: 600px;
+    background-color: #0c121f;
+    
+}
+
+.hero-content {
+    flex-shrink: 0;
+    max-width: 600px;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-image-container {
+    flex-grow: 1;
+    max-width: 300px;
+    
+}
+
+.hero-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 12px;
+    
+}
+
+/* Cards */
+.card-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: #1a2a47;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-header {
+    position: relative;
+}
+
+.card-logo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.card-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.button-card {
+    width: 100%;
+}
+
+.card-library {
+    padding-bottom: 20px;
+}
+
+.library-grid .card-title {
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #0c121f;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid #2d3748;
+}
+
+.footer-links {
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #f8fafc;
+}
+
+.footer-copyright {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    .card-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+.back-link, .privacy-link {
+    margin-top: 20px;
+    font-size: 1em;
+}
+
+.back-link a, .privacy-link a {
+    color: #4c5da9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.back-link a:hover, .privacy-link a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.footer-copyright a {
+    color: #ffffff!important;
+    text-decoration: none;
+}
+
+.footer-copyright a:hover {
+    text-decoration: underline;
+}
+
+.section ul li a {
+    color: #ffffff!important;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.section ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos adicionais para centralizar o conteúdo desta página */
+.welcome-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.welcome-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.welcome-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #94a3b8;
+}
